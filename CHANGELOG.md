@@ -2,6 +2,10 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.9.0
+- On a Mac, Reel now also updates the Firefox inside it, through the same Update button. You no longer need to run the installer again for that.
+- If an update is undone, Reel now also puts back your sign-in and history as they were before it.
+
 ## 0.8.0
 - The Mac menu bar is Reel's own now: File, Edit, View, Go, Playback and Help. The tab, bookmark, history and developer menus are gone, and so are Firefox's entries in the Dock menu.
 - Closing Reel just closes it, without asking. On a Mac, closing the window also quits the app.
