@@ -2,6 +2,9 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.10.0
+- New under Settings, Playback: a preferred quality, from 360p to 4K, that Reel picks for every video. If a video doesn't have it, Reel takes the next one down.
+
 ## 0.9.0
 - On a Mac, Reel now also updates the Firefox inside it, through the same Update button. You no longer need to run the installer again for that.
 - If an update is undone, Reel now also puts back your sign-in and history as they were before it.
