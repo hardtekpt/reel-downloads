@@ -1,0 +1,4 @@
+{
+ "data": "{\n \"version\": \"0.7.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.7.0/Reel-Windows.zip\",\n \"size\": 311720,\n \"sha256\": \"f26b5ca59ae31f3ce35e7310d1bfa218a5b2532b3338b5c847c8819ba910b3f8\",\n \"notes\": [\n  \"Reel now updates itself: when a new version is ready, an Update button appears beside Settings.\"\n ]\n}",
+ "signature": "v2iezcLJ1seeaXJOI4rBpIfL8ShYsyk9IMtcUskOWiv57CyQ2W1w/Lye4eoo08pL/O7vaPS38/HScyH7EVpqAQ=="
+}

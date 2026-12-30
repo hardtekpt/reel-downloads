@@ -1,0 +1,4 @@
+{
+ "data": "{\n \"version\": \"0.7.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.7.0/Reel-Linux.tar.gz\",\n \"size\": 294863,\n \"sha256\": \"976e26332d9014770649ade66b94277fd5958d4aca8c30a9b80e8ddc2bb75bc8\",\n \"notes\": [\n  \"Reel now updates itself: when a new version is ready, an Update button appears beside Settings.\"\n ]\n}",
+ "signature": "MJ8BhFgmx3q6IhQ0vH0JASeADIIbw3JUBPEBb3osZS3/xBIvIvfMCvcWiXFCXH6jO2mtmFweR+W6jXklLdh1Cw=="
+}

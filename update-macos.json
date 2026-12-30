@@ -1,0 +1,4 @@
+{
+ "data": "{\n \"version\": \"0.7.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.7.0/Reel-macOS.zip\",\n \"size\": 323712,\n \"sha256\": \"9900b8be6e3e9b65970b76a72eb447c106c46eadddbae0b348972f6f9649319c\",\n \"notes\": [\n  \"Reel now updates itself: when a new version is ready, an Update button appears beside Settings.\"\n ]\n}",
+ "signature": "AYiwUYmlhl+5AjvvCaLmQkaipIhgtFovaPtRTTLj+Hrwlq9YtzGRDHQfLveSpIJ9xwu9jCjjJ41sX4fj+FRZCQ=="
+}
