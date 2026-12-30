@@ -2,6 +2,9 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.15.0
+- You can add your own extensions: Settings, Extensions, Add extension from a file. Each one gets a switch, its options and a Remove button there.
+
 ## 0.14.0
 - Rest the pointer on a video and it plays right there, without sound. The + button stays on top, so you can save it while it plays.
 - Move along the bottom of the picture, or swipe sideways on a trackpad, to look through the video without opening it.
