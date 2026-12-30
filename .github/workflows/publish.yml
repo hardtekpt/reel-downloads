@@ -20,6 +20,18 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
+      # Installed copies only accept updates signed with UPDATE_KEY. Versions before 0.7.0 have no updater and no update-key.txt.
+      - name: Sign the updates
+        if: hashFiles('update-key.txt') != ''
+        env:
+          UPDATE_KEY: ${{ secrets.UPDATE_KEY }}
+        run: |
+          version=$(cat VERSION)
+          python3 -m venv ~/venv && ~/venv/bin/pip install -q cryptography
+          for package in Windows.zip macOS.zip Linux.tar.gz; do
+            ~/venv/bin/python publish_update.py "${package%%.*}" "$version/Reel-$package" . \
+              --version "$version" --changelog CHANGELOG.md --public-key update-key.txt
+          done
       - name: Publish the version
         env:
           GH_TOKEN: ${{ github.token }}
@@ -30,3 +42,9 @@ jobs:
           sha256sum --strict -c SHA256SUMS.txt
           gh release create "v$version" Reel-Windows.zip Reel-macOS.zip Reel-Linux.tar.gz SHA256SUMS.txt \
             --target "$GITHUB_SHA" --title "Reel $version" --notes-file notes.md
+      - name: Offer it to installed copies
+        if: hashFiles('update-key.txt') != ''
+        run: |
+          git add update-*.json
+          git -c user.name=Reel -c user.email=reel@users.noreply.github.com commit -m "Offer Reel $(cat VERSION) as an update"
+          git push
