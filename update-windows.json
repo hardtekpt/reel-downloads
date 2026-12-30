@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.9.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.9.0/Reel-Windows.zip\",\n \"size\": 318541,\n \"sha256\": \"babb0183a7f242c24890f5553db731b6e1117d9602d796dfbbdec2ccd1f7a5a9\",\n \"notes\": [\n  \"On a Mac, Reel now also updates the Firefox inside it, through the same Update button. You no longer need to run the installer again for that.\",\n  \"If an update is undone, Reel now also puts back your sign-in and history as they were before it.\"\n ]\n}",
- "signature": "Iop+EqxhGzS1EU61tgGFXuX7giBMJ7RkuEITAktkb6qw+FE2LKGQOFUvUYd8TgVA3iZ24jjg2fyQTt9h4gRJCg=="
+ "data": "{\n \"version\": \"0.10.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.10.0/Reel-Windows.zip\",\n \"size\": 319766,\n \"sha256\": \"9dc4923b5397f2f1f53d6593bb21c0029f496e84554571d5cc7132b7fc12a482\",\n \"notes\": [\n  \"New under Settings, Playback: a preferred quality, from 360p to 4K, that Reel picks for every video. If a video doesn't have it, Reel takes the next one down.\"\n ]\n}",
+ "signature": "ik/ZJqwQ+HpKuKAAvsoQ25jg7c1ITaiBpWVye1rSU6XSi+2vN1ya9hwm4CNJBe9UMM9ZVFMrbHmlbse3RcQACg=="
 }
