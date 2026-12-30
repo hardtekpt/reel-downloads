@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.14.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.14.0/Reel-macOS.zip\",\n \"size\": 343766,\n \"sha256\": \"89f8129044480ec109eb93e3bbc75b195c5b658cfb0470a4046e30e2e06d0d18\",\n \"notes\": [\n  \"Rest the pointer on a video and it plays right there, without sound. The + button stays on top, so you can save it while it plays.\",\n  \"Move along the bottom of the picture, or swipe sideways on a trackpad, to look through the video without opening it.\",\n  \"If you'd rather not have previews, turn off Preview videos under Settings, Playback.\"\n ]\n}",
- "signature": "iqKWVQfO3r8MSZv5tyt3F2Kkum/MKv57oVKOGYr0BLwQgY8J5uOGMsgDak56Yp14mfd/URIbQxd+nuymU3/FCQ=="
+ "data": "{\n \"version\": \"0.15.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.15.0/Reel-macOS.zip\",\n \"size\": 344896,\n \"sha256\": \"ce9a2d67b74d8d27c1c5036bc0bb18ba6cf1ad12fe39460c39ff158abc7de4fb\",\n \"notes\": [\n  \"You can add your own extensions: Settings, Extensions, Add extension from a file. Each one gets a switch, its options and a Remove button there.\"\n ]\n}",
+ "signature": "3eQkGxBSu5iKdmBqTaJJ/67Gx4IagcG5xqx4UwfFfidgDnZUsf1CE7zbgZu9M31dAn4jfuN6ryad60MymSOgCg=="
 }

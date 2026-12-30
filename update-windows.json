@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.14.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.14.0/Reel-Windows.zip\",\n \"size\": 331091,\n \"sha256\": \"8b2248f404fe9ba11d49124980bc8525b5d01f21dd501c0894d1525b12fa4f9c\",\n \"notes\": [\n  \"Rest the pointer on a video and it plays right there, without sound. The + button stays on top, so you can save it while it plays.\",\n  \"Move along the bottom of the picture, or swipe sideways on a trackpad, to look through the video without opening it.\",\n  \"If you'd rather not have previews, turn off Preview videos under Settings, Playback.\"\n ]\n}",
- "signature": "mr2LIl9V/Ao1sGAYRm7zq28HldJ5m8KyeUH02ondzo4qNGDHTWbFm3IMv2ug68GvKHTgUImm7TLA0FxkO7NFBA=="
+ "data": "{\n \"version\": \"0.15.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.15.0/Reel-Windows.zip\",\n \"size\": 332221,\n \"sha256\": \"ee59cb959f21376b2527d922d06fc90ba290a83b96f98305d5a3398ed6ebcbe2\",\n \"notes\": [\n  \"You can add your own extensions: Settings, Extensions, Add extension from a file. Each one gets a switch, its options and a Remove button there.\"\n ]\n}",
+ "signature": "w7N1/HOah9uBnEDbBihDJCpP8Ix/Rr7Xso/x926GYyWSz/D6k1j0q/F3g0nUanovDJSERH+UyCWrXJZ6hFB2Bg=="
 }
