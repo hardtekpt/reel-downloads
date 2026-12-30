@@ -1,0 +1,32 @@
+name: Publish
+
+# Publishes the folder named in VERSION as a release. Standard runners are free in a public repository.
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish the version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(cat VERSION)
+          [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::VERSION is not a version number."; exit 1; }
+          cd "$version"
+          sha256sum --strict -c SHA256SUMS.txt
+          gh release create "v$version" Reel-Windows.zip Reel-macOS.zip Reel-Linux.tar.gz SHA256SUMS.txt \
+            --target "$GITHUB_SHA" --title "Reel $version" --notes-file notes.md
