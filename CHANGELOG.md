@@ -2,6 +2,12 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.13.0
+- Right-click a video and choose Open in New Window to watch it in a small window of its own. Open as many as you like, for example to follow several live streams at once.
+- Each of these windows has a sound button. A new one starts muted if another video can already be heard.
+- Cmd+N on a Mac, or Ctrl+N elsewhere, moves the video you are watching into its own window. The button at the window's top right moves it back.
+- You can close the main window and keep the videos open.
+
 ## 0.11.0
 - The home page is calmer: at most four videos across, and only the picture, length, title, channel and age of each. Point at a video for its save button, category, views and menu. Videos you saved keep a small tick in their category's colour.
 - On the home page, the To watch reel is now a thin bar that opens when you point at it.
