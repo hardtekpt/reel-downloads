@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.10.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.10.0/Reel-Linux.tar.gz\",\n \"size\": 303218,\n \"sha256\": \"4571768a8eab297a69fcce086c758345a70b17313875a3235d95ccc23f0c695e\",\n \"notes\": [\n  \"New under Settings, Playback: a preferred quality, from 360p to 4K, that Reel picks for every video. If a video doesn't have it, Reel takes the next one down.\"\n ]\n}",
- "signature": "8WnreU8v++z3dlX+igP6ucE+CoKCh6diV3/vjeeNknZHMJjQdOldl+MG+X/xhk6KGo8p0cAs3ni/VUB1tx2aCA=="
+ "data": "{\n \"version\": \"0.11.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.11.0/Reel-Linux.tar.gz\",\n \"size\": 305726,\n \"sha256\": \"44573cf26ecafe01c7622c95cf34eab7cb9e4d46e2b434f509795cb66fa34de3\",\n \"notes\": [\n  \"The home page is calmer: at most four videos across, and only the picture, length, title, channel and age of each. Point at a video for its save button, category, views and menu. Videos you saved keep a small tick in their category's colour.\",\n  \"On the home page, the To watch reel is now a thin bar that opens when you point at it.\",\n  \"To go back to the old home page, choose Full under Settings, Appearance, Home page.\"\n ]\n}",
+ "signature": "xoclMBKmPotlF3K+oeZeZXQmbFryTl7+LKrFlE8DcxggTLAF+/e+q9DcoNE8c2ILN69xECagx04no5gwe8RLCg=="
 }

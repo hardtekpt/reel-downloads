@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.10.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.10.0/Reel-Windows.zip\",\n \"size\": 319766,\n \"sha256\": \"9dc4923b5397f2f1f53d6593bb21c0029f496e84554571d5cc7132b7fc12a482\",\n \"notes\": [\n  \"New under Settings, Playback: a preferred quality, from 360p to 4K, that Reel picks for every video. If a video doesn't have it, Reel takes the next one down.\"\n ]\n}",
- "signature": "ik/ZJqwQ+HpKuKAAvsoQ25jg7c1ITaiBpWVye1rSU6XSi+2vN1ya9hwm4CNJBe9UMM9ZVFMrbHmlbse3RcQACg=="
+ "data": "{\n \"version\": \"0.11.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.11.0/Reel-Windows.zip\",\n \"size\": 321881,\n \"sha256\": \"81e85ee09edffee58a4505850a7583cda8f66a00f12a4e165697fa61e649ca40\",\n \"notes\": [\n  \"The home page is calmer: at most four videos across, and only the picture, length, title, channel and age of each. Point at a video for its save button, category, views and menu. Videos you saved keep a small tick in their category's colour.\",\n  \"On the home page, the To watch reel is now a thin bar that opens when you point at it.\",\n  \"To go back to the old home page, choose Full under Settings, Appearance, Home page.\"\n ]\n}",
+ "signature": "SUa+PhEgK6Flp9BZ0U8goS6ZHbbZK2FC5i7u+gDrpwtgD6BF07SWyZwUFhmdFC+aZX+L7B6ay1TipMW1wC/TAA=="
 }

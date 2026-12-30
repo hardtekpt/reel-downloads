@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.10.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.10.0/Reel-macOS.zip\",\n \"size\": 332441,\n \"sha256\": \"30934a4a06f6cc75bfa751fa1b6661446dcdeca413ea79d84367e8b2c93c4b50\",\n \"notes\": [\n  \"New under Settings, Playback: a preferred quality, from 360p to 4K, that Reel picks for every video. If a video doesn't have it, Reel takes the next one down.\"\n ]\n}",
- "signature": "753QlMVD16rIbs6pb4ZpNbVUGnORgOcGZZuJFUfgwvjUBvTMHWfxXcC17g8K3Q2qhpqPsr4O4SMPuG/k5ZCjDA=="
+ "data": "{\n \"version\": \"0.11.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.11.0/Reel-macOS.zip\",\n \"size\": 334556,\n \"sha256\": \"a89917affa45951929f4aa840545531e49978e05956f3a0fa1b1a1a2f9e680ca\",\n \"notes\": [\n  \"The home page is calmer: at most four videos across, and only the picture, length, title, channel and age of each. Point at a video for its save button, category, views and menu. Videos you saved keep a small tick in their category's colour.\",\n  \"On the home page, the To watch reel is now a thin bar that opens when you point at it.\",\n  \"To go back to the old home page, choose Full under Settings, Appearance, Home page.\"\n ]\n}",
+ "signature": "pEpeWA+yGtXKNr6alYiMfZQDFGrfy65uhgTsICOfo3Nv8II+iGS4v0WS4lv5OU31dQnY9mp/TYOM/Fvn/2vFCg=="
 }
