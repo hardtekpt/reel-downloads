@@ -1,0 +1,24 @@
+name: Show the public key
+
+# Prints the public half of the UPDATE_KEY secret, which goes into update-key.txt and into the app.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/show-key.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  show:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          UPDATE_KEY: ${{ secrets.UPDATE_KEY }}
+        run: |
+          python3 -m venv ~/venv && ~/venv/bin/pip install -q cryptography
+          ~/venv/bin/python publish_update.py --public
