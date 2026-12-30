@@ -2,6 +2,11 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.14.0
+- Rest the pointer on a video and it plays right there, without sound. The + button stays on top, so you can save it while it plays.
+- Move along the bottom of the picture, or swipe sideways on a trackpad, to look through the video without opening it.
+- If you'd rather not have previews, turn off Preview videos under Settings, Playback.
+
 ## 0.13.0
 - Right-click a video and choose Open in New Window to watch it in a small window of its own. Open as many as you like, for example to follow several live streams at once.
 - Each of these windows has a sound button. A new one starts muted if another video can already be heard.
