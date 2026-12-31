@@ -2,6 +2,12 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.21.0
+- Recommended videos beside a video start closed. Click Recommended to open the list, or choose one of YouTube's tabs above it, which are back.
+- Live streams fill the window again in theatre mode, without an empty strip on the right.
+- A closed Live chat no longer runs in the background, so live streams are lighter on your computer.
+- Where YouTube offers only a bell for a channel you follow, you now see Subscribed instead of nothing.
+
 ## 0.20.0
 - Choose the tabs at the top of the window under Settings, Top bar. History, Watch later, Liked videos, Playlists and Channels can now be there too, in any order.
 - Cmd or Ctrl with 1, 2, 3 and so on follows the order of your tabs. The number after the last tab opens You.
