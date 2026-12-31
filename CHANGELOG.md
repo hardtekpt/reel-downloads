@@ -2,6 +2,11 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.19.0
+- Open in New Window now opens a full-size window with the normal video page and the same bar at the top, not a small one with only the video.
+- A window opened this way has a sound button beside your account, and still starts muted if another video can already be heard.
+- Fixed: a new window now and then showed YouTube without Reel's look.
+
 ## 0.17.0
 - The video page is much simpler: the title, one row with the channel, Subscribe, likes and dislikes, To watch and a ⋯ menu for the rest, then one quiet line. Join, the bell, Ask, Thanks and other extras are gone.
 - The description and the comments start closed. Click Description or Comments to open them. Live streams have a Live chat button there too.
