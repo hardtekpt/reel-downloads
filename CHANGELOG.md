@@ -2,6 +2,12 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.22.0
+- Reel is leaner: dislike counts are now part of Reel itself, and the Return YouTube Dislike, DeArrow and Player toolbar extensions are gone. The update removes them and keeps your choices. Only uBlock Origin, to block ads, and SponsorBlock, to skip sponsors, stay.
+- Dislike counts no longer ask a question first. Return YouTube Dislike gets the ID of each video you open, and nothing else. You can switch the counts off under Settings, Playback.
+- Calmer titles and thumbnails, under Settings, Appearance, takes over from DeArrow: no capitals, emoji or "!!!", and a plain frame from the video as its picture. It works without any outside service.
+- New in place of the Player toolbar: a speed for every video, under Settings, Playback.
+
 ## 0.21.0
 - Recommended videos beside a video start closed. Click Recommended to open the list, or choose one of YouTube's tabs above it, which are back.
 - Live streams fill the window again in theatre mode, without an empty strip on the right.
