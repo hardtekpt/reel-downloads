@@ -2,6 +2,11 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.16.0
+- Subs now lists all your channels down the left side, from A to Z. Click one to open it. The list stays, so you can go straight on to the next.
+- Type in Find a channel above the list to narrow it down, and press Enter to open the first one.
+- A red dot means new videos, and LIVE means the channel is live right now. In a small window the list shrinks to the channel pictures.
+
 ## 0.15.0
 - You can add your own extensions: Settings, Extensions, Add extension from a file. Each one gets a switch, its options and a Remove button there.
 
