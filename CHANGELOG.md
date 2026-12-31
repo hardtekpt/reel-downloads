@@ -2,6 +2,14 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.17.0
+- The video page is much simpler: the title, one row with the channel, Subscribe, likes and dislikes, To watch and a ⋯ menu for the rest, then one quiet line. Join, the bell, Ask, Thanks and other extras are gone.
+- The description and the comments start closed. Click Description or Comments to open them. Live streams have a Live chat button there too.
+- On the video page, the To watch reel is hidden. Point at the bottom edge of the window to bring it up.
+- Dislike counts are back, through the Return YouTube Dislike extension. The first time, it asks to share which videos you open: choose Allow in Firefox, then Allow. You can switch it off under Settings, Extensions.
+- To go back to the old video page, choose Full under Settings, Appearance, Video page.
+- On a Mac, the settings icon no longer touches the right edge of the window.
+
 ## 0.16.0
 - Subs now lists all your channels down the left side, from A to Z. Click one to open it. The list stays, so you can go straight on to the next.
 - Type in Find a channel above the list to narrow it down, and press Enter to open the first one.
