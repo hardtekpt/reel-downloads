@@ -2,6 +2,12 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.23.0
+- Going back to a tab shows it at once. Reel keeps each page as you left it, asks YouTube in the background, and changes the page only when something on it is new.
+- The first visit to a tab is quicker too: Reel fetches your tabs shortly after it starts, but never while you watch a video.
+- Liked videos, Watch later and other playlists each keep their own page.
+- Home keeps its recommendations for half an hour. Click Home again while you are on it to get new ones. That works for every tab.
+
 ## 0.22.0
 - Reel is leaner: dislike counts are now part of Reel itself, and the Return YouTube Dislike, DeArrow and Player toolbar extensions are gone. The update removes them and keeps your choices. Only uBlock Origin, to block ads, and SponsorBlock, to skip sponsors, stay.
 - Dislike counts no longer ask a question first. Return YouTube Dislike gets the ID of each video you open, and nothing else. You can switch the counts off under Settings, Playback.
