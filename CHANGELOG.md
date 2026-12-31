@@ -2,6 +2,12 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.20.0
+- Choose the tabs at the top of the window under Settings, Top bar. History, Watch later, Liked videos, Playlists and Channels can now be there too, in any order.
+- Cmd or Ctrl with 1, 2, 3 and so on follows the order of your tabs. The number after the last tab opens You.
+- When the window is too narrow for the names, the tabs become icons.
+- On a playlist, its cover no longer hides the pictures of the videos.
+
 ## 0.19.0
 - Open in New Window now opens a full-size window with the normal video page and the same bar at the top, not a small one with only the video.
 - A window opened this way has a sound button beside your account, and still starts muted if another video can already be heard.
