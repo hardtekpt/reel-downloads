@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.15.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.15.0/Reel-macOS.zip\",\n \"size\": 344896,\n \"sha256\": \"ce9a2d67b74d8d27c1c5036bc0bb18ba6cf1ad12fe39460c39ff158abc7de4fb\",\n \"notes\": [\n  \"You can add your own extensions: Settings, Extensions, Add extension from a file. Each one gets a switch, its options and a Remove button there.\"\n ]\n}",
- "signature": "3eQkGxBSu5iKdmBqTaJJ/67Gx4IagcG5xqx4UwfFfidgDnZUsf1CE7zbgZu9M31dAn4jfuN6ryad60MymSOgCg=="
+ "data": "{\n \"version\": \"0.16.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.16.0/Reel-macOS.zip\",\n \"size\": 349904,\n \"sha256\": \"1b717d50caff111bd560ac56507fc42c1d697b6b7bdff13c06763ded0f0455bc\",\n \"notes\": [\n  \"Subs now lists all your channels down the left side, from A to Z. Click one to open it. The list stays, so you can go straight on to the next.\",\n  \"Type in Find a channel above the list to narrow it down, and press Enter to open the first one.\",\n  \"A red dot means new videos, and LIVE means the channel is live right now. In a small window the list shrinks to the channel pictures.\"\n ]\n}",
+ "signature": "NZStviMDTPylYxYWFz4/Erb5C7sBAQbtzbQ0ac+Db6r/NYdvpw3A2pbULWWE7aE7sgTvM1fyUXCYr3OW0DBpBg=="
 }

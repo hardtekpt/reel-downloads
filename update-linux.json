@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.15.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.15.0/Reel-Linux.tar.gz\",\n \"size\": 316264,\n \"sha256\": \"0437d05e799c5d2fddf7f585d70cc1232ca4309c266912b15902135919ac356c\",\n \"notes\": [\n  \"You can add your own extensions: Settings, Extensions, Add extension from a file. Each one gets a switch, its options and a Remove button there.\"\n ]\n}",
- "signature": "12mjrLcS3MDfZGnuPp+6v18OTo4xbYJmuw1nV2EvmAifwQDcyD5JfD6zSKDXK2/ZuWyMbHwKQU6nxJdIiPq3AA=="
+ "data": "{\n \"version\": \"0.16.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.16.0/Reel-Linux.tar.gz\",\n \"size\": 320218,\n \"sha256\": \"a941152dd17df8b99993a77d7371e5604320abaeb90517bd6e26343225d7b6be\",\n \"notes\": [\n  \"Subs now lists all your channels down the left side, from A to Z. Click one to open it. The list stays, so you can go straight on to the next.\",\n  \"Type in Find a channel above the list to narrow it down, and press Enter to open the first one.\",\n  \"A red dot means new videos, and LIVE means the channel is live right now. In a small window the list shrinks to the channel pictures.\"\n ]\n}",
+ "signature": "GJ6hAnGGOvSfrPoWcVRUAbZsrR/A4oK/K0Q3AZgf3JRrH7brPnRxfXBthvIZ+kYGk31SjFMn/OAeYH3y1IXoDQ=="
 }
