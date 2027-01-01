@@ -2,6 +2,11 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.24.0
+- Your tabs are ready soon after Reel starts, without opening them once first. Reel fetches each tab you chose, and your You page, and builds them out of sight, with their first pictures.
+- It does this one page at a time, while you are not moving the mouse, typing or scrolling, and never while you watch a video.
+- If YouTube does not answer for one tab, the others still get ready, and Reel tries that one again.
+
 ## 0.23.0
 - Going back to a tab shows it at once. Reel keeps each page as you left it, asks YouTube in the background, and changes the page only when something on it is new.
 - The first visit to a tab is quicker too: Reel fetches your tabs shortly after it starts, but never while you watch a video.
