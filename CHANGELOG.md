@@ -2,6 +2,11 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.25.0
+- Drag the videos in To watch into the order you like, on its own page, in the reel and in the side panel. A line shows where the video will land, and Reel plays them in that order.
+- Drop a video in another category to move it there.
+- A long list scrolls along while you drag near its edge. Escape puts the video back.
+
 ## 0.24.0
 - Your tabs are ready soon after Reel starts, without opening them once first. Reel fetches each tab you chose, and your You page, and builds them out of sight, with their first pictures.
 - It does this one page at a time, while you are not moving the mouse, typing or scrolling, and never while you watch a video.
