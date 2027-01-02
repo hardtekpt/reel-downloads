@@ -2,6 +2,12 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.27.0
+- A video you choose opens in a new Playing tab, and Home, Subs, search or a channel stays as you left it, at the same place on the page. Go back to browsing while the video goes on.
+- The next video you choose takes its place in Playing. Videos from To watch and the reel play there too.
+- Back leads from the video to the page where you chose it. Ctrl or Cmd with P opens Playing from anywhere, and the Playback menu works while you browse.
+- A channel or search opened from a video shows in the browsing tab, so the video keeps playing.
+
 ## 0.26.0
 - Live streams you add to To watch go into their own category, Live streams. Reel makes it when you add the first one. Streams and premieres that are only scheduled go there too.
 - You can still move a stream to another category, and recordings of past streams are sorted like any other video.
