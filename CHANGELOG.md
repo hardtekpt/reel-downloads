@@ -2,6 +2,10 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.28.0
+- Close the Playing tab with its ×. The video stops and you are back where you were browsing.
+- Ctrl or Cmd with W closes the Playing tab too while you look at it. Anywhere else it still closes the window.
+
 ## 0.27.1
 - An update started from Settings or To watch brings you back to the page you were browsing. Since 0.27.0 it could open your You page instead.
 
