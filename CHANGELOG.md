@@ -2,6 +2,10 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.26.0
+- Live streams you add to To watch go into their own category, Live streams. Reel makes it when you add the first one. Streams and premieres that are only scheduled go there too.
+- You can still move a stream to another category, and recordings of past streams are sorted like any other video.
+
 ## 0.25.0
 - Drag the videos in To watch into the order you like, on its own page, in the reel and in the side panel. A line shows where the video will land, and Reel plays them in that order.
 - Drop a video in another category to move it there.
