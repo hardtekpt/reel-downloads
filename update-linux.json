@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.27.1\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.27.1/Reel-Linux.tar.gz\",\n \"size\": 346384,\n \"sha256\": \"522f447c9238980fd102b8603e81d3fc1406b2afef5562738ddc2283e8f8db7f\",\n \"notes\": [\n  \"An update started from Settings or To watch brings you back to the page you were browsing. Since 0.27.0 it could open your You page instead.\"\n ]\n}",
- "signature": "pHa+SFwtF0MkQfvOsER8FyyRuu/wMPDVABYraELQKT6TV6xz6PJt0raM7tdoPV1sECMrpZOLDERhEu9Hmf/mCQ=="
+ "data": "{\n \"version\": \"0.28.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.28.0/Reel-Linux.tar.gz\",\n \"size\": 346644,\n \"sha256\": \"e8a64e3c804586f63a66e21299343c52990d94df0e4b89e7ce1d42a4e09f8594\",\n \"notes\": [\n  \"Close the Playing tab with its \\u00d7. The video stops and you are back where you were browsing.\",\n  \"Ctrl or Cmd with W closes the Playing tab too while you look at it. Anywhere else it still closes the window.\"\n ]\n}",
+ "signature": "d4PV7B36CiFI3lDfalsM6d3i/6jBErNAmmknOdIr80d4oxzEOmHpos2ktN5td6Z5ddrAfs1FNseoLHHwyt7GDg=="
 }

@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.27.1\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.27.1/Reel-Windows.zip\",\n \"size\": 362100,\n \"sha256\": \"b666106a5a50ee56178f166a24efbf67a61331168fa51a777a42c6bc9f98c756\",\n \"notes\": [\n  \"An update started from Settings or To watch brings you back to the page you were browsing. Since 0.27.0 it could open your You page instead.\"\n ]\n}",
- "signature": "s9g0NsMAVWbp9HQL8CV11xZlBWQTRUgywOL8TwfkG2csHShUpRfOV66tmos5wfpfXYmIIupOEP35VMrW1kDGDA=="
+ "data": "{\n \"version\": \"0.28.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.28.0/Reel-Windows.zip\",\n \"size\": 362385,\n \"sha256\": \"2c97d1d0ffef664f5a63976702e578359d0e1ea694fcdd4dbfa6fe7d6c5661da\",\n \"notes\": [\n  \"Close the Playing tab with its \\u00d7. The video stops and you are back where you were browsing.\",\n  \"Ctrl or Cmd with W closes the Playing tab too while you look at it. Anywhere else it still closes the window.\"\n ]\n}",
+ "signature": "e0s7RWC3bI4LNW09Stfmhr+OcHHQzC9kMRqgn91IuM54AenoomQ3j3feuSNyH0B9BU1rnq44MocIAYHjlhHqBg=="
 }
