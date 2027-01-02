@@ -1,4 +1,4 @@
 {
- "data": "{\n \"version\": \"0.28.0\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.28.0/Reel-macOS.zip\",\n \"size\": 375060,\n \"sha256\": \"3f500d63d231a67455cfe69559abcd861162c025f839adbfde16537fd0c96c63\",\n \"notes\": [\n  \"Close the Playing tab with its \\u00d7. The video stops and you are back where you were browsing.\",\n  \"Ctrl or Cmd with W closes the Playing tab too while you look at it. Anywhere else it still closes the window.\"\n ]\n}",
- "signature": "K7o+f28E7xaFijnK9BsEjPPiWE+k18fXQuaeamtERshK/WA/kkXmZFX+GhAgMbJtVvRJGUSPC/a5ETNCuy3HAw=="
+ "data": "{\n \"version\": \"0.28.1\",\n \"url\": \"https://raw.githubusercontent.com/hardtekpt/reel-downloads/main/0.28.1/Reel-macOS.zip\",\n \"size\": 375540,\n \"sha256\": \"eeb328e6e7b3cad1f0cd761a04a0103809f7745b09c9a9905d2c0bdee52f768d\",\n \"notes\": [\n  \"\\\"Calmer titles and thumbnails\\\" now changes the pictures you already see at once. Until now they could keep their old look until you restarted Reel.\"\n ]\n}",
+ "signature": "a/kvlckscHdNbGRq9BX7bKu+xdKiFeiOXNqhsndNH75w6ssFnSJJX1nAmE7BCG2iYa2R5l4qiiiZaZ21KonXDg=="
 }
