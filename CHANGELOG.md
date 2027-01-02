@@ -2,6 +2,9 @@
 
 The points under a version are what people see when Reel offers it as an update, so write them for people who use the app.
 
+## 0.27.1
+- An update started from Settings or To watch brings you back to the page you were browsing. Since 0.27.0 it could open your You page instead.
+
 ## 0.27.0
 - A video you choose opens in a new Playing tab, and Home, Subs, search or a channel stays as you left it, at the same place on the page. Go back to browsing while the video goes on.
 - The next video you choose takes its place in Playing. Videos from To watch and the reel play there too.
