@@ -1,6 +1,6 @@
 # Reel user guide
 
-[Back to the overview](../README.md) · Written for Reel 0.28.0
+[Back to the overview](../README.md) · Written for Reel 0.28.1
 
 - [The window](#the-window)
 - [Home](#home)
@@ -160,7 +160,7 @@ Every row has switches in Settings. Ads pay the people who make the videos. If t
 
 ![And after](images/calm-after.webp)
 
-Calmer titles can lose a capital that belonged there, such as in a name or an abbreviation. Pictures that are already loaded can keep their old look until you restart Reel.
+Calmer titles can lose a capital that belonged there, such as in a name or an abbreviation.
 
 ## Settings
 
